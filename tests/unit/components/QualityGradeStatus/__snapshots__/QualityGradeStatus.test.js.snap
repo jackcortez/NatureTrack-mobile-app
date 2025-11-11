@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Quality Grade casual should render correctly 1`] = `
+<View>
+  <SvgMock
+    accessibilityLabel="Quality Grade: Casual"
+    accessible={true}
+    color="#454545"
+    opacity={1}
+    testID="QualityGrade.casual"
+  />
+</View>
+`;
+
+exports[`Quality Grade needs_id should render correctly 1`] = `
+<View>
+  <SvgMock
+    accessibilityLabel="Quality Grade: Needs ID"
+    accessible={true}
+    color="#454545"
+    opacity={1}
+    testID="QualityGrade.needs_id"
+  />
+</View>
+`;
+
+exports[`Quality Grade research should render correctly 1`] = `
+<View>
+  <SvgMock
+    accessibilityLabel="Quality Grade: Research"
+    accessible={true}
+    color="#454545"
+    opacity={1}
+    testID="QualityGrade.research"
+  />
+</View>
+`;

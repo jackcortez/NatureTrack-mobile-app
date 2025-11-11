@@ -1,0 +1,24 @@
+appId: org.inaturalist.iNaturalistMobile
+---
+- launchApp
+- extendedWaitUntil:
+    visible: iNaturalist
+    timeout: 10000
+
+# dismiss iNaturalist FTUE
+- runFlow:
+    when:
+      visible: Continue
+    commands:
+      - tapOn: Close
+- assertVisible: Use iNaturalist to identify any living thing
+
+- launchApp:
+    appId: com.apple.mobilesafari
+- tapOn: Address
+- inputText: "https://www.inaturalist.org/users/sign_in?confirmed=true"
+- pressKey: Enter
+- assertVisible: .*Open in the iNaturalist app.*
+- tapOn: OPEN
+
+- assertVisible: Your email is confirmed! Please log in to continue.

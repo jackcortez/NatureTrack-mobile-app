@@ -1,0 +1,33 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Body4 renders correctly 1`] = `
+<Text
+  maxFontSizeMultiplier={2}
+  style={
+    [
+      {
+        "color": "#454545",
+      },
+      {
+        "fontFamily": "Lato-Regular",
+      },
+      [
+        {
+          "textAlign": "left",
+        },
+        [
+          {
+            "fontSize": 11,
+            "lineHeight": 13.2,
+          },
+          {
+            "fontFamily": "Lato-Regular",
+          },
+        ],
+      ],
+    ]
+  }
+>
+  Body4
+</Text>
+`;

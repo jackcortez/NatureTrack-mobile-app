@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`List2 renders correctly 1`] = `
+<Text
+  maxFontSizeMultiplier={2}
+  style={
+    [
+      {
+        "color": "#454545",
+      },
+      {
+        "fontSize": 14,
+        "lineHeight": 16.8,
+      },
+      {
+        "fontFamily": "Lato-Regular",
+      },
+    ]
+  }
+>
+  List2
+</Text>
+`;
